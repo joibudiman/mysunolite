@@ -21,9 +21,9 @@ APP_NAME = "My Suno"
 THEME_COLOR = "#00a347"
 
 # Aktifkan setelah membuat namespace KV (lihat instruksi di atas):
-# [[kv_namespaces]]
-# binding = "PLAYLIST_KV"
-# id = "<id-namespace-dari-wrangler-kv-namespace-create>"
+[[mysunolite-playlist]]
+binding = "PLAYLIST_KV"
+id = "<44e14efde0c9468894c3800cef02734b>"
 
 # Halaman statis (index.html, admin.html, screenshots, playlist.json seed)
 # disajikan dari folder public/.
